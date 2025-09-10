@@ -1,7 +1,9 @@
 {
-  "build": {
-    "installCommand": "npm install --force",
-    "buildCommand": "npm run build",
-    "outputDirectory": ".next"
+  "version": 3,
+  "installCommand": "npm install --legacy-peer-deps",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "env": {
+    "NODE_ENV": "production"
   }
 }
